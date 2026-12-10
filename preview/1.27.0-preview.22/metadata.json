@@ -1,0 +1,13 @@
+{
+  "version": "1.27.0-preview.22",
+  "binary": {
+    "windows": {
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.22.zip",
+      "sha256": "a3a689e82b982a73ab0891c7df03fc888b65d7c5273af14ad273b11aa1c05f72"
+    },
+    "linux": {
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.22.zip",
+      "sha256": "98eb509f510a5969f4a6da0fb29deb1215f8709b67702709d551ad18db3b6359"
+    }
+  }
+}
